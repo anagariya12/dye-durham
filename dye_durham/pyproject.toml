@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "name-sorter"
+version = "1.0.0"
+description = "Sorts names by last name, then by given names."
+readme = "README.md"
+requires-python = ">=3.9"
+
+[project.scripts]
+name-sorter = "name_sorter.__main__:main"
+
+[tool.setuptools]
+packages = ["name_sorter"]
